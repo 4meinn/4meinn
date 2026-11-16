@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Security Lab Write-ups logo: a lab flask with bubbling green liquid and a security shield">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".35" r=".85">
+      <stop offset="0" stop-color="#17604c"/>
+      <stop offset="1" stop-color="#051a14"/>
+    </radialGradient>
+    <linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6bf5bb"/>
+      <stop offset="1" stop-color="#17a06a"/>
+    </linearGradient>
+    <clipPath id="tile"><rect width="120" height="120" rx="27"/></clipPath>
+    <clipPath id="glass"><path d="M46 22V43L24.5 82Q19.5 93 31 93H77Q88.5 93 83.5 82L62 43V22Z"/></clipPath>
+    <path id="shield" d="M0 -16L13 -11V-1.5C13 7.4 7.3 13 0 16.2C-7.3 13 -13 7.4 -13 -1.5V-11Z"/>
+  </defs>
+  <style>
+    .wave{animation:wave 2.6s linear infinite}
+    @keyframes wave{0%{transform:translateX(0)}100%{transform:translateX(-30px)}}
+    .b{opacity:0;animation:rise 2.4s ease-in infinite}
+    @keyframes rise{0%{opacity:0;transform:translateY(0)}20%{opacity:.95}85%{opacity:.8}100%{opacity:0;transform:translateY(-24px)}}
+    .puff{opacity:0;animation:puff 3.6s ease-out infinite}
+    @keyframes puff{0%,10%{opacity:0;transform:translateY(0) scale(.6)}25%{opacity:.9}100%{opacity:0;transform:translateY(-18px) scale(1.25)}}
+    /* the shield answers each time a bubble escapes */
+    .guard{animation:guard 3.6s ease-in-out infinite}
+    @keyframes guard{0%,58%,100%{transform:scale(1)}68%{transform:scale(1.13)}80%{transform:scale(1)}}
+    .key{animation:key 3.6s ease-in-out infinite}
+    @keyframes key{0%,58%,100%{fill:#6bf5bb}68%{fill:#ffffff}84%{fill:#6bf5bb}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#tile)">
+    <rect width="120" height="120" fill="url(#bg)"/>
+
+    <!-- what escapes through the neck -->
+    <g fill="#a9f9d6">
+      <g transform="translate(54 16)"><circle class="puff" r="3.2"/></g>
+      <g transform="translate(60 13)"><circle class="puff" r="2.2" style="animation-delay:1.2s"/></g>
+      <g transform="translate(49 11)"><circle class="puff" r="1.8" style="animation-delay:2.4s"/></g>
+    </g>
+
+    <g clip-path="url(#glass)">
+      <path class="wave" fill="url(#liquid)" d="M-10 65q7.5 -4.5 15 0t15 0t15 0t15 0t15 0t15 0t15 0t15 0t15 0t15 0V110H-10Z"/>
+      <g fill="#d9ffee">
+        <circle class="b" cx="42" cy="86" r="3"/>
+        <circle class="b" cx="55" cy="88" r="2.1" style="animation-delay:.8s"/>
+        <circle class="b" cx="64" cy="85" r="2.6" style="animation-delay:1.5s"/>
+        <circle class="b" cx="50" cy="82" r="1.6" style="animation-delay:2s"/>
+      </g>
+    </g>
+
+    <g fill="none" stroke="#eafff6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M46 22V43L24.5 82Q19.5 93 31 93H77Q88.5 93 83.5 82L62 43V22" stroke-width="3.4"/>
+      <path d="M40 21H68" stroke-width="4.4"/>
+      <path d="M34 79L41.5 65.5" stroke-width="2.6" stroke-opacity=".45"/>
+    </g>
+
+    <!-- the security part: a shield with a keyhole -->
+    <g transform="translate(86 87)">
+      <g class="guard">
+        <use href="#shield" fill="#06211a" stroke="#06211a" stroke-width="7" stroke-linejoin="round"/>
+        <use href="#shield" fill="#0f3d30" stroke="#eafff6" stroke-width="2.6" stroke-linejoin="round"/>
+        <g class="key" fill="#6bf5bb">
+          <circle cy="-3.4" r="3.7"/>
+          <path d="M-2.1 -1.4L-3.5 7H3.5L2.1 -1.4Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="118.5" height="118.5" rx="26.25" fill="none" stroke="#2c7a62" stroke-width="1.5"/>
+</svg>

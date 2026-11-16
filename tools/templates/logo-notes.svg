@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Field Notes logo: a clipboard with a note being written and ticked off">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".35" r=".85">
+      <stop offset="0" stop-color="#6b4a12"/>
+      <stop offset="1" stop-color="#1c1204"/>
+    </radialGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffcf5c"/>
+      <stop offset="1" stop-color="#e79a1f"/>
+    </linearGradient>
+    <clipPath id="tile"><rect width="120" height="120" rx="27"/></clipPath>
+  </defs>
+  <style>
+    /* one loop is 6 s: three lines are written, then the note is ticked off */
+    .ln{stroke-dasharray:1;stroke-dashoffset:0;animation:6s linear infinite}
+    .ln1{animation-name:ln1}.ln2{animation-name:ln2}.ln3{animation-name:ln3}
+    @keyframes ln1{0%,5%{stroke-dashoffset:1}19%,96%{stroke-dashoffset:0}97%,100%{stroke-dashoffset:1}}
+    @keyframes ln2{0%,22%{stroke-dashoffset:1}36%,96%{stroke-dashoffset:0}97%,100%{stroke-dashoffset:1}}
+    @keyframes ln3{0%,39%{stroke-dashoffset:1}50%,96%{stroke-dashoffset:0}97%,100%{stroke-dashoffset:1}}
+    .tick{animation:tick 6s cubic-bezier(.3,1.5,.5,1) infinite}
+    @keyframes tick{0%,56%{opacity:0;transform:scale(.3)}64%,94%{opacity:1;transform:scale(1)}97%,100%{opacity:0;transform:scale(.3)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#tile)">
+    <rect width="120" height="120" fill="url(#bg)"/>
+    <rect x="29" y="25" width="62" height="78" rx="10" fill="url(#board)" stroke="#7a4c08" stroke-width="2"/>
+    <rect x="36" y="34" width="48" height="62" rx="4.5" fill="#fffaf0"/>
+    <rect x="46" y="17" width="28" height="15" rx="5.5" fill="#56666e" stroke="#2b363b" stroke-width="2"/>
+    <circle cx="60" cy="24" r="2.6" fill="#1c1204"/>
+    <g fill="none" stroke="#8a7245" stroke-width="3.4" stroke-linecap="round">
+      <path class="ln ln1" pathLength="1" d="M44 49H76"/>
+      <path class="ln ln2" pathLength="1" d="M44 60H69"/>
+      <path class="ln ln3" pathLength="1" d="M44 71H74"/>
+    </g>
+    <g transform="translate(83 91)">
+      <g class="tick">
+        <circle r="13.5" fill="#3ddc97" stroke="#1c1204" stroke-width="3"/>
+        <path d="M-6 .5L-1.8 4.7L6.4 -4.2" fill="none" stroke="#0c2a1d" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="118.5" height="118.5" rx="26.25" fill="none" stroke="#8a611a" stroke-width="1.5"/>
+</svg>

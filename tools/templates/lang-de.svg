@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 44" width="150" height="44" role="img" aria-label="German: intermediate">
+  <rect x=".75" y=".75" width="148.5" height="42.5" rx="7" fill="#0f2027" stroke="#2f5560" stroke-width="1.5"/>
+  <rect x="8" y="8" width="28" height="28" rx="5" fill="#f0a732"/>
+  <text x="22" y="26" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="800" fill="#1c1204" textLength="14.5" lengthAdjust="spacingAndGlyphs">DE</text>
+  <text x="46" y="20" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#edf5f6" textLength="50.3" lengthAdjust="spacingAndGlyphs">German</text>
+  <text x="46" y="34" font-family="ui-monospace,'Cascadia Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="10" font-weight="600" fill="#8fa9ae" textLength="88.8" lengthAdjust="spacing">INTERMEDIATE</text>
+</svg>

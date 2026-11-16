@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 132" width="880" height="132" role="img" aria-labelledby="footer-title footer-desc">
+  <title id="footer-title">Thanks for reading</title>
+  <desc id="footer-desc">The nine pixel characters of Local Clipboard Translator walk past in a line: Berry, Hermit, Balloon, Sprout Bot, Blob, Kitty, Beetle, TV Bot and Ghost. Below them: thanks for scrolling. Pixel characters by GrafxKid (CC0).</desc>
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#24697c"/>
+      <stop offset="1" stop-color="#154452"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#63b3c6" stop-opacity="0"/>
+      <stop offset=".12" stop-color="#63b3c6"/>
+      <stop offset=".88" stop-color="#63b3c6"/>
+      <stop offset="1" stop-color="#63b3c6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="880" height="132" rx="18"/></clipPath>
+  </defs>
+  <style>
+    /* the line is drawn twice, one card width apart, and moves one card width per loop */
+    .parade{animation:parade 40s linear infinite}
+    @keyframes parade{0%{transform:translateX(0)}100%{transform:translateX(880px)}}
+
+    .f{opacity:0;animation:fr4 .64s steps(1,end) infinite}
+    .f0{opacity:1}
+    .f1{animation-delay:.16s}.f2{animation-delay:.32s}.f3{animation-delay:.48s}
+    @keyframes fr4{0%{opacity:1}25%,100%{opacity:0}}
+
+    .two .f{animation-name:fr2;animation-duration:1.4s}
+    .two .f1{animation-delay:.7s}
+    @keyframes fr2{0%{opacity:1}50%,100%{opacity:0}}
+
+    .hops .f{animation-duration:.8s}
+    .hops .f1{animation-delay:.2s}.hops .f2{animation-delay:.4s}.hops .f3{animation-delay:.6s}
+
+    .fly .f0{display:none}
+    .fly .f{animation-name:fr3;animation-duration:.48s}
+    .fly .f1{opacity:1;animation-delay:0s}.fly .f2{animation-delay:.16s}.fly .f3{animation-delay:.32s}
+    @keyframes fr3{0%{opacity:1}33.333%,100%{opacity:0}}
+
+    .bob{animation:bob 2.6s ease-in-out infinite}
+    .bob2{animation-duration:3.4s}
+    .bob3{animation-name:bob3;animation-duration:3s}
+    @keyframes bob3{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+    @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+
+    .p{opacity:0;animation:rise 11s linear infinite}
+    @keyframes rise{0%{transform:translateY(0);opacity:0}20%{opacity:.7}70%{opacity:.4}100%{transform:translateY(-70px);opacity:0}}
+
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="880" height="132" fill="url(#sea)"/>
+    <g fill="#d3f8ff">
+      <circle class="p" cx="70" cy="96" r="1.4" style="animation-delay:-3s"/>
+      <circle class="p" cx="212" cy="88" r="1.1" style="animation-delay:-8s"/>
+      <circle class="p" cx="356" cy="98" r="1.6" style="animation-delay:-1s"/>
+      <circle class="p" cx="498" cy="90" r="1.2" style="animation-delay:-6s"/>
+      <circle class="p" cx="644" cy="97" r="1.5" style="animation-delay:-9.5s"/>
+      <circle class="p" cx="790" cy="86" r="1.1" style="animation-delay:-4.5s"/>
+    </g>
+    <rect x="0" y="106" width="880" height="26" fill="#0a2630" fill-opacity=".6"/>
+    <rect x="0" y="105.2" width="880" height="1.6" fill="url(#floor)"/>
+    <text x="440" y="123" text-anchor="middle" font-family="ui-monospace,'Cascadia Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="10" letter-spacing="2.6" fill="#a9d6df">THANKS FOR SCROLLING</text>
+
+    <g class="parade" shape-rendering="crispEdges">
+      <g transform="translate(20.5 43) scale(3)">{{sprite:berry}}</g>
+      <g transform="translate(118.5 67) scale(3)">{{sprite:hermit}}</g>
+      <g transform="translate(223.5 15)"><g class="bob bob3"><g class="two" transform="scale(3)">{{sprite:balloon}}</g></g></g>
+      <g transform="translate(312.5 52) scale(3)">{{sprite:sprout_bot}}</g>
+      <g class="hops" transform="translate(416 34) scale(3)">{{sprite:blob}}</g>
+      <g transform="translate(506.5 16)"><g class="bob bob2"><g class="fly" transform="scale(3)">{{sprite:kitty}}</g></g></g>
+      <g transform="translate(610.5 46) scale(3)">{{sprite:beetle}}</g>
+      <g transform="translate(703.5 37) scale(3)">{{sprite:tv_bot}}</g>
+      <g transform="translate(805 46)"><g class="bob"><g transform="scale(3)">{{sprite:ghost}}</g></g></g>
+
+      <g transform="translate(-859.5 43) scale(3)">{{sprite:berry}}</g>
+      <g transform="translate(-761.5 67) scale(3)">{{sprite:hermit}}</g>
+      <g transform="translate(-656.5 15)"><g class="bob bob3"><g class="two" transform="scale(3)">{{sprite:balloon}}</g></g></g>
+      <g transform="translate(-567.5 52) scale(3)">{{sprite:sprout_bot}}</g>
+      <g class="hops" transform="translate(-464 34) scale(3)">{{sprite:blob}}</g>
+      <g transform="translate(-373.5 16)"><g class="bob bob2"><g class="fly" transform="scale(3)">{{sprite:kitty}}</g></g></g>
+      <g transform="translate(-269.5 46) scale(3)">{{sprite:beetle}}</g>
+      <g transform="translate(-176.5 37) scale(3)">{{sprite:tv_bot}}</g>
+      <g transform="translate(-75 46)"><g class="bob"><g transform="scale(3)">{{sprite:ghost}}</g></g></g>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="879" height="131" rx="17.5" fill="none" stroke="#2f7386"/>
+</svg>

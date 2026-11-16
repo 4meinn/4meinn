@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 40" width="152" height="40" role="img" aria-label="Open to work">
+  <style>
+    .led{animation:led 2.4s ease-in-out infinite}
+    .ring{opacity:0;animation:ring 2.4s ease-out infinite}
+    @keyframes led{0%,100%{opacity:1}50%{opacity:.5}}
+    @keyframes ring{0%{transform:scale(.6);opacity:.75}100%{transform:scale(2.4);opacity:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect x=".75" y=".75" width="150.5" height="38.5" rx="19.25" fill="#0c2a20" stroke="#2a8a64" stroke-width="1.5"/>
+  <g transform="translate(22 20)">
+    <circle class="ring" r="5" fill="none" stroke="#3ddc97" stroke-width="1.4" vector-effect="non-scaling-stroke"/>
+    <circle class="led" r="5" fill="#3ddc97"/>
+  </g>
+  <text x="38" y="25.2" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="600" fill="#e9fff5" textLength="96" lengthAdjust="spacingAndGlyphs">Open to work</text>
+</svg>

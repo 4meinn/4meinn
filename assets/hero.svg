@@ -1,0 +1,289 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" width="880" height="350" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Metin Berkay Şen</title>
+  <desc id="hero-desc">B.Sc. Computer Engineering. AI and LLM systems, security. Germany. Open to work. Two red eyes watch from a deep-sea background with a slow radar sweep and drifting light, while a small pixel character hops along the bottom and says Merhaba, Hallo and Hello. Pixel character by GrafxKid (CC0).</desc>
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#11303a"/>
+      <stop offset=".5" stop-color="#0a1c23"/>
+      <stop offset="1" stop-color="#060d11"/>
+    </linearGradient>
+    <radialGradient id="ember" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e24b57" stop-opacity=".2"/>
+      <stop offset=".55" stop-color="#e24b57" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#e24b57" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c9dfe4"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e24b57" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#e24b57"/>
+      <stop offset="1" stop-color="#e24b57" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2c5560" stop-opacity="0"/>
+      <stop offset=".12" stop-color="#2c5560"/>
+      <stop offset=".88" stop-color="#2c5560"/>
+      <stop offset="1" stop-color="#2c5560" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c4f1ff" stop-opacity=".07"/>
+      <stop offset=".7" stop-color="#c4f1ff" stop-opacity=".018"/>
+      <stop offset="1" stop-color="#c4f1ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-150%" width="200%" height="400%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="bokeh" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="1.6"/>
+    </filter>
+    <clipPath id="card"><rect width="880" height="350" rx="18"/></clipPath>
+    <clipPath id="nameclip"><text x="440" y="140" text-anchor="middle" font-size="58" font-weight="800" letter-spacing=".5">Metin Berkay Şen</text></clipPath>
+    <path id="eye" d="M48 34 C104 68 156 96 206 114 C174 120 138 116 108 99 C84 85 64 62 48 34 Z"/>
+    <g id="eyes" transform="scale(.4) translate(-280 -77)">
+      <use href="#eye"/>
+      <use href="#eye" transform="translate(560 0) scale(-1 1)"/>
+    </g>
+  </defs>
+  <style>
+    text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}
+    .mono{font-family:ui-monospace,'Cascadia Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace}
+
+    /* light from above: slow shafts that sway and breathe */
+    .shaft{animation:sway 13s ease-in-out infinite}
+    .shaft2{animation-duration:17s;animation-delay:-6s}
+    .shaft3{animation-duration:21s;animation-delay:-11s}
+    .shaft4{animation-duration:15s;animation-delay:-3s}
+    @keyframes sway{0%,100%{transform:rotate(-2.5deg);opacity:.55}50%{transform:rotate(3deg);opacity:1}}
+
+    /* eyes: follow the walker, blink, breathe */
+    .watch{animation:watch 64s linear infinite}
+    .blink{animation:blink 6.4s linear infinite}
+    .halo{animation:halo 4.8s ease-in-out infinite}
+    @keyframes watch{0%{transform:translateX(-9px)}90%{transform:translateX(9px)}100%{transform:translateX(-9px)}}
+    @keyframes blink{0%,90%{transform:scaleY(1)}92.5%{transform:scaleY(.1)}95%{transform:scaleY(1)}96.5%{transform:scaleY(.1)}99%,100%{transform:scaleY(1)}}
+    @keyframes halo{0%,100%{opacity:.45}50%{opacity:.85}}
+
+    /* sonar: a rotating sweep and two travelling pings */
+    .sweep{animation:sweep 10s linear infinite}
+    @keyframes sweep{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+    .ping{opacity:0;animation:ping 6s cubic-bezier(.2,.6,.4,1) infinite}
+    .ping2{animation-delay:3s}
+    @keyframes ping{0%{transform:scale(.25);opacity:.55}100%{transform:scale(4.6);opacity:0}}
+
+    /* plankton in three depths: far and slow, middle, near and out of focus */
+    .p{opacity:0;animation:rise1 16s linear infinite}
+    .p2{animation-name:rise2;animation-duration:12s}
+    .p3{animation-name:rise3;animation-duration:9s}
+    @keyframes rise1{0%{transform:translateY(0);opacity:0}20%{opacity:.55}70%{opacity:.3}100%{transform:translateY(-110px);opacity:0}}
+    @keyframes rise2{0%{transform:translateY(0);opacity:0}18%{opacity:.9}70%{opacity:.5}100%{transform:translateY(-160px);opacity:0}}
+    @keyframes rise3{0%{transform:translateY(0);opacity:0}25%{opacity:.5}75%{opacity:.25}100%{transform:translateY(-220px);opacity:0}}
+
+    /* a glint that crosses the name now and then */
+    .shine{animation:shine 9s ease-in-out infinite}
+    @keyframes shine{0%,62%{transform:translateX(0)}100%{transform:translateX(760px)}}
+
+    /* status light */
+    .led{animation:led 2.4s ease-in-out infinite}
+    .ledring{opacity:0;animation:ledring 2.4s ease-out infinite}
+    @keyframes led{0%,100%{opacity:1}50%{opacity:.45}}
+    @keyframes ledring{0%{transform:scale(.6);opacity:.7}100%{transform:scale(2.6);opacity:0}}
+
+    /* the walker: forty unhurried hops from one edge to the other, one hop every 1.6 s */
+    .walk{transform:translateX(174px);animation:walk 64s steps(40,end) infinite}
+    .hop{animation:hop 1.6s linear infinite}
+    .shadow{animation:shadow 1.6s linear infinite}
+    @keyframes walk{0%{transform:translateX(-60px)}100%{transform:translateX(980px)}}
+    @keyframes hop{0%,25%{transform:translateX(0);animation-timing-function:ease-in-out}75%,100%{transform:translateX(26px)}}
+    @keyframes shadow{0%,25%{transform:scale(1);opacity:.5}50%{transform:scale(.5);opacity:.22}75%,100%{transform:scale(1);opacity:.5}}
+
+    /* sprite frames: rest, jump, in the air, land */
+    .f{opacity:0;animation:frame 1.6s steps(1,end) infinite}
+    .f0{opacity:1}
+    .f1{animation-delay:.4s}.f2{animation-delay:.8s}.f3{animation-delay:1.2s}
+    @keyframes frame{0%{opacity:1}25%,100%{opacity:0}}
+
+    /* the speech bubble stays just above the head: it rises a moment before the jump and settles after the landing */
+    .lift{transform:translateY(-22px);animation:lift 1.6s linear infinite}
+    @keyframes lift{0%,16%{transform:translateY(-22px);animation-timing-function:ease-in-out}25%,75%{transform:translateY(-41px);animation-timing-function:ease-in-out}87%{transform:translateY(-19px);animation-timing-function:ease-in-out}100%{transform:translateY(-22px)}}
+
+    /* one greeting every three hops */
+    .bubble{animation:pop 4.8s ease-out infinite}
+    .say{opacity:0;animation:say 14.4s steps(1,end) infinite}
+    .say1{opacity:1}
+    .say2{animation-delay:4.8s}.say3{animation-delay:9.6s}
+    @keyframes pop{0%{opacity:0;transform:scale(.5)}5%{opacity:1;transform:scale(1.08)}9%,80%{opacity:1;transform:scale(1)}87%,100%{opacity:0;transform:scale(.85)}}
+    @keyframes say{0%{opacity:1}33.333%,100%{opacity:0}}
+
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="880" height="350" fill="url(#sea)"/>
+    <ellipse cx="440" cy="116" rx="330" ry="170" fill="url(#ember)"/>
+
+    <!-- light from above -->
+    <!-- each shaft is a wide faint beam with a narrower one inside, which reads as a soft edge -->
+    <g fill="url(#shaft)">
+      <g transform="translate(118 -30)"><g class="shaft"><path d="M-46 0H50L122 330H-26Z"/><path d="M-22 0H26L88 330H10Z"/></g></g>
+      <g transform="translate(286 -30)"><g class="shaft shaft2"><path d="M-30 0H34L70 300H-38Z"/><path d="M-12 0H16L44 300H-12Z"/></g></g>
+      <g transform="translate(612 -30)"><g class="shaft shaft3"><path d="M-38 0H40L36 310H-86Z"/><path d="M-16 0H18L8 310H-56Z"/></g></g>
+      <g transform="translate(772 -30)"><g class="shaft shaft4"><path d="M-50 0H46L22 330H-124Z"/><path d="M-24 0H20L-8 330H-92Z"/></g></g>
+    </g>
+
+    <!-- sonar: static rings and crosshair, the sweep, two pings -->
+    <g fill="none" stroke="#e24b57" stroke-opacity=".1">
+      <circle cx="440" cy="116" r="62"/>
+      <circle cx="440" cy="116" r="124"/>
+      <circle cx="440" cy="116" r="186"/>
+      <path d="M440 -80V310M240 116H640"/>
+    </g>
+    <g transform="translate(440 116)">
+      <!-- twelve wedges that all start at the leading edge: where they overlap the trail is brighter -->
+      <g class="sweep" fill="#ff5a68">
+        <path d="M0 0L340 0A340 340 0 0 0 339.4 -20.8Z" fill-opacity=".03"/>
+        <path d="M0 0L340 0A340 340 0 0 0 337.5 -41.4Z" fill-opacity=".022"/>
+        <path d="M0 0L340 0A340 340 0 0 0 334.3 -62Z" fill-opacity=".012"/>
+        <path d="M0 0L340 0A340 340 0 0 0 329.9 -82.3Z" fill-opacity=".012"/>
+        <path d="M0 0L340 0A340 340 0 0 0 324.3 -102.2Z" fill-opacity=".012"/>
+        <path d="M0 0L340 0A340 340 0 0 0 317.4 -121.8Z" fill-opacity=".012"/>
+        <path d="M0 0L340 0A340 340 0 0 0 309.4 -141Z" fill-opacity=".012"/>
+        <path d="M0 0L340 0A340 340 0 0 0 300.2 -159.6Z" fill-opacity=".012"/>
+        <path d="M0 0L340 0A340 340 0 0 0 289.9 -177.6Z" fill-opacity=".012"/>
+        <path d="M0 0L340 0A340 340 0 0 0 278.5 -195Z" fill-opacity=".012"/>
+        <path d="M0 0L340 0A340 340 0 0 0 266.1 -211.7Z" fill-opacity=".012"/>
+        <path d="M0 0L340 0A340 340 0 0 0 252.7 -227.5Z" fill-opacity=".012"/>
+        <path d="M0 0L340 0" fill="none" stroke="#ff6470" stroke-opacity=".32" stroke-width="1"/>
+      </g>
+    </g>
+    <g transform="translate(440 116)" fill="none" stroke="#e24b57" stroke-width="1.2">
+      <circle class="ping" r="56" vector-effect="non-scaling-stroke"/>
+      <circle class="ping ping2" r="56" vector-effect="non-scaling-stroke"/>
+    </g>
+
+    <!-- plankton, far -->
+    <g fill="#4da3ff">
+      <circle class="p" cx="38" cy="250" r="1" style="animation-delay:-3s"/>
+      <circle class="p" cx="96" cy="300" r=".9" style="animation-delay:-11s"/>
+      <circle class="p" cx="204" cy="268" r="1.1" style="animation-delay:-7s"/>
+      <circle class="p" cx="318" cy="302" r=".9" style="animation-delay:-14s"/>
+      <circle class="p" cx="468" cy="290" r="1" style="animation-delay:-1s"/>
+      <circle class="p" cx="548" cy="246" r="1.1" style="animation-delay:-9s"/>
+      <circle class="p" cx="664" cy="298" r=".9" style="animation-delay:-5s"/>
+      <circle class="p" cx="736" cy="262" r="1" style="animation-delay:-12.5s"/>
+      <circle class="p" cx="826" cy="306" r="1.1" style="animation-delay:-8s"/>
+    </g>
+    <g fill="#ff5a68">
+      <circle class="p" cx="132" cy="236" r="1" style="animation-delay:-5.5s"/>
+      <circle class="p" cx="388" cy="262" r=".9" style="animation-delay:-12s"/>
+      <circle class="p" cx="602" cy="282" r="1" style="animation-delay:-2.5s"/>
+      <circle class="p" cx="852" cy="244" r=".9" style="animation-delay:-10s"/>
+    </g>
+    <!-- plankton, middle -->
+    <g fill="#5fb4ff">
+      <circle class="p p2" cx="64" cy="292" r="1.6" style="animation-delay:-2s"/>
+      <circle class="p p2" cx="176" cy="306" r="1.9" style="animation-delay:-9s"/>
+      <circle class="p p2" cx="292" cy="282" r="1.4" style="animation-delay:-5s"/>
+      <circle class="p p2" cx="508" cy="304" r="1.5" style="animation-delay:-7.5s"/>
+      <circle class="p p2" cx="628" cy="270" r="1.8" style="animation-delay:-11s"/>
+      <circle class="p p2" cx="748" cy="296" r="1.4" style="animation-delay:-3.5s"/>
+      <circle class="p p2" cx="806" cy="262" r="1.7" style="animation-delay:-6.5s"/>
+    </g>
+    <g fill="#ff5a68">
+      <circle class="p p2" cx="148" cy="274" r="1.5" style="animation-delay:-6s"/>
+      <circle class="p p2" cx="246" cy="300" r="1.3" style="animation-delay:-10.5s"/>
+      <circle class="p p2" cx="406" cy="308" r="1.4" style="animation-delay:-1.5s"/>
+      <circle class="p p2" cx="566" cy="288" r="1.6" style="animation-delay:-4.5s"/>
+      <circle class="p p2" cx="690" cy="304" r="1.3" style="animation-delay:-8.5s"/>
+      <circle class="p p2" cx="842" cy="292" r="1.5" style="animation-delay:-.5s"/>
+    </g>
+    <!-- plankton, near -->
+    <g filter="url(#bokeh)">
+      <circle class="p p3" cx="92" cy="318" r="3.6" fill="#4da3ff" style="animation-delay:-2s"/>
+      <circle class="p p3" cx="338" cy="326" r="3" fill="#ff5a68" style="animation-delay:-6s"/>
+      <circle class="p p3" cx="590" cy="322" r="3.8" fill="#4da3ff" style="animation-delay:-4s"/>
+      <circle class="p p3" cx="796" cy="328" r="3.2" fill="#ff5a68" style="animation-delay:-7.5s"/>
+    </g>
+
+    <!-- eyes -->
+    <g transform="translate(440 46)">
+      <g class="watch">
+        <g class="blink">
+          <g class="halo" filter="url(#glow)" fill="#ff5a68"><use href="#eyes"/></g>
+          <g fill="#e24b57"><use href="#eyes"/></g>
+        </g>
+      </g>
+    </g>
+
+    <!-- name, with a glint -->
+    <text x="440" y="140" text-anchor="middle" font-size="58" font-weight="800" letter-spacing=".5" fill="url(#name)">Metin Berkay Şen</text>
+    <g clip-path="url(#nameclip)">
+      <g transform="skewX(-18)"><rect class="shine" x="150" y="84" width="64" height="74" fill="url(#shine)"/></g>
+    </g>
+    <rect x="230" y="164" width="420" height="1.6" fill="url(#rule)"/>
+
+    <!-- degree, then what I work on, then where -->
+    <g text-anchor="middle" font-weight="600">
+      <text class="mono" x="440" y="191" font-size="13" letter-spacing="3.2" fill="#c3dade">B.Sc. COMPUTER ENGINEERING</text>
+      <text class="mono" x="440" y="213" font-size="12" letter-spacing="3" fill="#8fa9ae">AI &amp; LLM SYSTEMS <tspan fill="#e24b57">·</tspan> SECURITY <tspan fill="#e24b57">·</tspan> GERMANY</text>
+    </g>
+
+    <!-- corners -->
+    <g font-size="10.5" letter-spacing="1.8" fill="#5f8089">
+      <path d="M28 24v12M22 30h12" stroke="#5f8089" stroke-width="1.2" fill="none"/>
+      <circle cx="28" cy="30" r="3.4" fill="none" stroke="#5f8089" stroke-width="1.2"/>
+      <text class="mono" x="42" y="34" textLength="132" lengthAdjust="spacing">48.14°N 11.58°E</text>
+    </g>
+    <!-- OPEN TO WORK: delete this group once it no longer applies, then run tools/build.py -->
+    <g>
+      <g transform="translate(737 30)">
+        <circle class="ledring" r="4" fill="none" stroke="#3ddc97" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+        <circle class="led" r="4" fill="#3ddc97"/>
+      </g>
+      <text class="mono" x="750" y="34" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#3ddc97" textLength="102" lengthAdjust="spacing">OPEN TO WORK</text>
+    </g>
+
+    <!-- sea floor -->
+    <rect x="0" y="322" width="880" height="28" fill="#04090c" fill-opacity=".55"/>
+    <rect x="0" y="321.2" width="880" height="1.6" fill="url(#floor)"/>
+    <g fill="#2c5560" fill-opacity=".7">
+      <rect x="96" y="330" width="14" height="1.6" rx=".8"/>
+      <rect x="254" y="336" width="8" height="1.6" rx=".8"/>
+      <rect x="418" y="331" width="18" height="1.6" rx=".8"/>
+      <rect x="566" y="337" width="10" height="1.6" rx=".8"/>
+      <rect x="702" y="331" width="14" height="1.6" rx=".8"/>
+      <rect x="808" y="336" width="8" height="1.6" rx=".8"/>
+    </g>
+
+    <!-- the walker, half the size it started at -->
+    <g transform="translate(0 322)">
+      <g class="walk">
+        <g class="hop">
+          <g transform="translate(0 1)"><ellipse class="shadow" rx="9" ry="1.9" fill="#000"/></g>
+          <g transform="translate(-12 -36) scale(1.5)"><g class="f f0"><path fill="#141414" d="M6 13h4v1h-4zM4 14h2v1h-2zM10 14h2v1h-2zM3 15h1v1h-1zM12 15h1v1h-1zM2 16h1v2h-1zM5 16h2v2h-2zM10 16h2v2h-2zM13 16h1v2h-1zM1 18h1v5h-1zM14 18h1v5h-1zM2 23h12v1h-12z"/><path fill="#2396e1" d="M6 14h4v1h-4zM4 15h1v1h-1zM7 15h1v1h-1zM9 15h1v1h-1zM3 16h1v7h-1zM8 16h1v4h-1zM2 18h1v4h-1zM4 18h1v5h-1zM7 18h1v2h-1zM9 18h1v2h-1zM12 18h2v4h-2zM5 19h2v1h-2zM10 19h2v1h-2zM5 20h1v1h-1zM11 20h1v1h-1zM12 22h1v1h-1z"/><path fill="#2854a9" d="M2 22h1v1h-1zM13 22h1v1h-1z"/><path fill="#6de0e5" d="M8 15h1v1h-1zM4 17h1v1h-1zM7 17h1v1h-1zM9 17h1v1h-1zM12 17h1v1h-1zM5 18h2v1h-2zM10 18h2v1h-2zM6 20h1v1h-1zM5 21h1v1h-1zM11 21h1v2h-1z"/><path fill="#f0eeec" d="M5 15h2v1h-2zM10 15h2v1h-2zM4 16h1v1h-1zM7 16h1v1h-1zM9 16h1v1h-1zM12 16h1v1h-1zM7 20h4v3h-4zM6 21h1v2h-1zM5 22h1v1h-1z"/></g><g class="f f1"><path fill="#141414" d="M6 0h4v1h-4zM4 1h2v1h-2zM10 1h2v1h-2zM3 2h1v1h-1zM12 2h1v1h-1zM2 3h1v2h-1zM5 3h2v2h-2zM10 3h2v2h-2zM13 3h1v2h-1zM1 5h1v3h-1zM14 5h1v3h-1zM2 8h1v2h-1zM13 8h1v2h-1zM3 10h1v1h-1zM12 10h1v1h-1zM4 11h1v4h-1zM11 11h1v1h-1zM10 12h1v2h-1zM7 13h2v1h-2zM5 14h2v1h-2zM8 14h2v1h-2z"/><path fill="#2396e1" d="M6 1h4v1h-4zM4 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM3 3h1v6h-1zM8 3h1v4h-1zM2 5h1v3h-1zM4 5h1v5h-1zM7 5h1v2h-1zM9 5h1v2h-1zM12 5h2v3h-2zM5 6h2v2h-2zM10 6h2v1h-2zM11 7h1v1h-1zM5 8h1v2h-1zM12 8h1v1h-1zM7 10h3v1h-3z"/><path fill="#2854a9" d="M3 9h1v1h-1zM12 9h1v1h-1zM4 10h3v1h-3zM10 10h2v1h-2zM5 11h6v1h-6zM5 12h5v1h-5zM5 13h2v1h-2zM9 13h1v1h-1z"/><path fill="#6de0e5" d="M8 2h1v1h-1zM4 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM12 4h1v1h-1zM5 5h2v1h-2zM10 5h2v1h-2zM7 7h1v1h-1zM6 8h1v1h-1zM11 8h1v2h-1z"/><path fill="#f0eeec" d="M5 2h2v1h-2zM10 2h2v1h-2zM4 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM12 3h1v1h-1zM8 7h3v3h-3zM7 8h1v2h-1zM6 9h1v1h-1z"/></g><g class="f f2"><path fill="#141414" d="M6 1h4v1h-4zM4 2h2v1h-2zM10 2h2v1h-2zM3 3h1v1h-1zM12 3h1v1h-1zM2 4h1v2h-1zM13 4h1v2h-1zM5 5h2v2h-2zM10 5h2v2h-2zM1 6h1v4h-1zM14 6h1v4h-1zM2 10h1v1h-1zM13 10h1v1h-1zM1 11h1v1h-1zM14 11h1v1h-1zM2 12h1v1h-1zM7 12h3v1h-3zM13 12h1v1h-1zM3 13h4v1h-4zM10 13h3v1h-3z"/><path fill="#2396e1" d="M6 2h4v1h-4zM4 3h4v1h-4zM9 3h3v1h-3zM3 4h2v1h-2zM7 4h3v1h-3zM12 4h1v1h-1zM3 5h1v5h-1zM8 5h1v4h-1zM2 6h1v3h-1zM13 6h1v3h-1zM4 7h1v3h-1zM7 7h1v2h-1zM9 7h1v2h-1zM12 7h1v3h-1zM5 8h2v2h-2zM10 8h2v1h-2zM11 9h1v1h-1zM5 10h1v2h-1zM2 11h1v1h-1zM4 11h1v1h-1zM7 11h3v1h-3zM11 11h2v1h-2zM6 12h1v1h-1zM10 12h1v1h-1z"/><path fill="#2854a9" d="M2 9h1v1h-1zM13 9h1v1h-1zM3 10h2v1h-2zM12 10h1v1h-1zM3 11h1v2h-1zM6 11h1v1h-1zM10 11h1v1h-1zM13 11h1v1h-1zM4 12h2v1h-2zM11 12h2v1h-2z"/><path fill="#6de0e5" d="M8 3h1v1h-1zM4 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM12 6h1v1h-1zM5 7h2v1h-2zM10 7h2v1h-2zM7 9h1v1h-1zM6 10h1v1h-1zM11 10h1v1h-1z"/><path fill="#f0eeec" d="M5 4h2v1h-2zM10 4h2v1h-2zM4 5h1v1h-1zM7 5h1v1h-1zM9 5h1v1h-1zM12 5h1v1h-1zM8 9h3v2h-3zM7 10h1v1h-1z"/></g><g class="f f3"><path fill="#141414" d="M5 15h6v1h-6zM3 16h2v1h-2zM11 16h2v1h-2zM2 17h1v1h-1zM13 17h1v1h-1zM1 18h1v2h-1zM14 18h1v2h-1zM4 19h4v1h-4zM10 19h4v1h-4zM0 20h1v3h-1zM15 20h1v3h-1zM1 23h14v1h-14z"/><path fill="#2396e1" d="M5 16h6v1h-6zM3 17h5v2h-5zM10 17h3v2h-3zM2 18h1v4h-1zM8 18h2v3h-2zM13 18h1v1h-1zM3 19h1v4h-1zM1 20h1v2h-1zM4 20h4v1h-4zM10 20h5v1h-5zM4 21h2v1h-2zM11 21h4v1h-4zM4 22h1v1h-1zM12 22h2v1h-2z"/><path fill="#2854a9" d="M1 22h2v1h-2zM14 22h1v1h-1z"/><path fill="#6de0e5" d="M8 17h2v1h-2zM6 21h1v1h-1zM5 22h1v1h-1zM11 22h1v1h-1z"/><path fill="#f0eeec" d="M7 21h4v2h-4zM6 22h1v1h-1z"/></g></g>
+          <g class="lift">
+            <g class="bubble">
+              <g transform="scale(.8)">
+                <rect x="-50" y="-43" width="100" height="34" rx="10" fill="#fffdf5" stroke="#151515" stroke-width="2"/>
+                <path d="M-7 -10L0 0L7 -10Z" fill="#fffdf5"/>
+                <path d="M-7 -8.4L0 0L7 -8.4" fill="none" stroke="#151515" stroke-width="2" stroke-linejoin="round"/>
+                <g font-size="15.5" font-weight="600" fill="#1c1c1c" text-anchor="middle">
+                  <text class="say say1" y="-20.5">Merhaba!</text>
+                  <text class="say say2" y="-20.5">Hallo!</text>
+                  <text class="say say3" y="-20.5">Hello!</text>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="879" height="349" rx="17.5" fill="none" stroke="#244049"/>
+</svg>

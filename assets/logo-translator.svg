@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Local Clipboard Translator logo: a blue pixel blob inside a speech bubble">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".35" r=".85">
+      <stop offset="0" stop-color="#2a5fc4"/>
+      <stop offset="1" stop-color="#0b1a44"/>
+    </radialGradient>
+    <clipPath id="tile"><rect width="120" height="120" rx="27"/></clipPath>
+  </defs>
+  <style>
+    /* the blob rests, then squashes for a moment */
+    .rest{animation:rest 1.6s steps(1,end) infinite}
+    .squash{opacity:0;animation:squash 1.6s steps(1,end) infinite}
+    @keyframes rest{0%{opacity:1}72%{opacity:0}100%{opacity:0}}
+    @keyframes squash{0%{opacity:0}72%{opacity:1}100%{opacity:1}}
+    .heart{opacity:0;animation:heart 3.2s ease-out infinite}
+    .heart2{animation-delay:1.6s}
+    @keyframes heart{0%,35%{opacity:0;transform:translateY(0)}45%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
+    .bubble{animation:nod 3.2s ease-in-out infinite}
+    @keyframes nod{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#tile)">
+    <rect width="120" height="120" fill="url(#bg)"/>
+    <g fill="#ffffff" fill-opacity=".1">
+      <circle cx="18" cy="26" r="2"/>
+      <circle cx="104" cy="44" r="1.6"/>
+      <circle cx="96" cy="102" r="2.2"/>
+      <circle cx="22" cy="96" r="1.4"/>
+    </g>
+    <g class="bubble">
+      <!-- bubble and tail are one outline, so no stroke crosses another where they meet -->
+      <path d="M32 19H88A15 15 0 0 1 103 34V67A15 15 0 0 1 88 82H59L42 99L38 82H32A15 15 0 0 1 17 67V34A15 15 0 0 1 32 19Z" fill="#fffdf5" stroke="#151515" stroke-width="3" stroke-linejoin="round"/>
+      <g transform="translate(28 -21) scale(4)" shape-rendering="crispEdges">
+        <g class="rest"><path fill="#141414" d="M6 13h4v1h-4zM4 14h2v1h-2zM10 14h2v1h-2zM3 15h1v1h-1zM12 15h1v1h-1zM2 16h1v2h-1zM5 16h2v2h-2zM10 16h2v2h-2zM13 16h1v2h-1zM1 18h1v5h-1zM14 18h1v5h-1zM2 23h12v1h-12z"/><path fill="#2396e1" d="M6 14h4v1h-4zM4 15h1v1h-1zM7 15h1v1h-1zM9 15h1v1h-1zM3 16h1v7h-1zM8 16h1v4h-1zM2 18h1v4h-1zM4 18h1v5h-1zM7 18h1v2h-1zM9 18h1v2h-1zM12 18h2v4h-2zM5 19h2v1h-2zM10 19h2v1h-2zM5 20h1v1h-1zM11 20h1v1h-1zM12 22h1v1h-1z"/><path fill="#2854a9" d="M2 22h1v1h-1zM13 22h1v1h-1z"/><path fill="#6de0e5" d="M8 15h1v1h-1zM4 17h1v1h-1zM7 17h1v1h-1zM9 17h1v1h-1zM12 17h1v1h-1zM5 18h2v1h-2zM10 18h2v1h-2zM6 20h1v1h-1zM5 21h1v1h-1zM11 21h1v2h-1z"/><path fill="#f0eeec" d="M5 15h2v1h-2zM10 15h2v1h-2zM4 16h1v1h-1zM7 16h1v1h-1zM9 16h1v1h-1zM12 16h1v1h-1zM7 20h4v3h-4zM6 21h1v2h-1zM5 22h1v1h-1z"/></g>
+        <g class="squash"><path fill="#141414" d="M5 15h6v1h-6zM3 16h2v1h-2zM11 16h2v1h-2zM2 17h1v1h-1zM13 17h1v1h-1zM1 18h1v2h-1zM14 18h1v2h-1zM4 19h4v1h-4zM10 19h4v1h-4zM0 20h1v3h-1zM15 20h1v3h-1zM1 23h14v1h-14z"/><path fill="#2396e1" d="M5 16h6v1h-6zM3 17h5v2h-5zM10 17h3v2h-3zM2 18h1v4h-1zM8 18h2v3h-2zM13 18h1v1h-1zM3 19h1v4h-1zM1 20h1v2h-1zM4 20h4v1h-4zM10 20h5v1h-5zM4 21h2v1h-2zM11 21h4v1h-4zM4 22h1v1h-1zM12 22h2v1h-2z"/><path fill="#2854a9" d="M1 22h2v1h-2zM14 22h1v1h-1z"/><path fill="#6de0e5" d="M8 17h2v1h-2zM6 21h1v1h-1zM5 22h1v1h-1zM11 22h1v1h-1z"/><path fill="#f0eeec" d="M7 21h4v2h-4zM6 22h1v1h-1z"/></g>
+      </g>
+    </g>
+    <g fill="#ff5d7a" shape-rendering="crispEdges">
+      <g transform="translate(85 31) scale(2)"><path class="heart" d="M1 0h2v1h-2zM4 0h2v1h-2zM0 1h7v2h-7zM1 3h5v1h-5zM2 4h3v1h-3zM3 5h1v1h-1z"/></g>
+      <g transform="translate(21 42) scale(1.5)"><path class="heart heart2" d="M1 0h2v1h-2zM4 0h2v1h-2zM0 1h7v2h-7zM1 3h5v1h-5zM2 4h3v1h-3zM3 5h1v1h-1z"/></g>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="118.5" height="118.5" rx="26.25" fill="none" stroke="#3d68c0" stroke-width="1.5"/>
+</svg>

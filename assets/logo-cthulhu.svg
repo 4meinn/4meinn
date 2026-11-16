@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Cthulhu logo: two red eyes over a sonar ring">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".4" r=".8">
+      <stop offset="0" stop-color="#17353f"/>
+      <stop offset="1" stop-color="#050b0e"/>
+    </radialGradient>
+    <radialGradient id="ember" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e24b57" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#e24b57" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="word" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff7480"/>
+      <stop offset="1" stop-color="#d63d4a"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-200%" width="200%" height="500%">
+      <feGaussianBlur stdDeviation="3.2"/>
+    </filter>
+    <clipPath id="tile"><rect width="120" height="120" rx="27"/></clipPath>
+    <path id="eye" d="M48 34 C104 68 156 96 206 114 C174 120 138 116 108 99 C84 85 64 62 48 34 Z"/>
+    <g id="eyes" transform="scale(.2) translate(-280 -77)">
+      <use href="#eye"/>
+      <use href="#eye" transform="translate(560 0) scale(-1 1)"/>
+    </g>
+  </defs>
+  <style>
+    .blink{animation:blink 5.6s linear infinite}
+    .halo{animation:halo 4s ease-in-out infinite}
+    .ping{opacity:0;animation:ping 4s cubic-bezier(.2,.6,.4,1) infinite}
+    @keyframes blink{0%,88%{transform:scaleY(1)}91%{transform:scaleY(.1)}94%{transform:scaleY(1)}96%{transform:scaleY(.1)}99%,100%{transform:scaleY(1)}}
+    @keyframes halo{0%,100%{opacity:.5}50%{opacity:.95}}
+    @keyframes ping{0%{transform:scale(.3);opacity:.7}100%{transform:scale(3.6);opacity:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#tile)">
+    <rect width="120" height="120" fill="url(#bg)"/>
+    <circle cx="60" cy="62" r="56" fill="url(#ember)"/>
+    <g fill="none" stroke="#e24b57" stroke-opacity=".17">
+      <circle cx="60" cy="62" r="20"/>
+      <circle cx="60" cy="62" r="38"/>
+      <path d="M60 14V110M12 62H108"/>
+    </g>
+    <g transform="translate(60 62)">
+      <circle class="ping" r="14" fill="none" stroke="#e24b57" stroke-width="1.4" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g transform="translate(60 46)">
+      <g class="blink">
+        <g class="halo" filter="url(#glow)" fill="#ff5a68"><use href="#eyes"/></g>
+        <g fill="#ee4f5c"><use href="#eyes"/></g>
+      </g>
+    </g>
+    <text x="61.5" y="88" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="3" fill="url(#word)" textLength="82" lengthAdjust="spacing">CTHULHU</text>
+  </g>
+  <rect x=".75" y=".75" width="118.5" height="118.5" rx="26.25" fill="none" stroke="#2a4a54" stroke-width="1.5"/>
+</svg>
