@@ -69,8 +69,8 @@
       <a href="https://github.com/4meinn/security-lab-writeups"><img src="assets/logo-labs.svg" width="104" align="top" alt="Security Lab Write-ups logo"></a>
     </td>
     <td valign="top">
-      <b><a href="https://github.com/4meinn/security-lab-writeups">Security Lab Write-ups</a></b> &nbsp;·&nbsp; 42 web security labs, documented<br>
-      <sub>9 × SQL injection · 13 × access control · 14 × XSS · 6 × path traversal · PortSwigger Web Security Academy</sub>
+      <b><a href="https://github.com/4meinn/security-lab-writeups">Security Lab Write-ups</a></b> &nbsp;·&nbsp; 50 web security labs, documented<br>
+      <sub>9 × SQL injection · 13 × access control · 14 × XSS · 6 × path traversal · 4 × information disclosure · 3 × OS command injection · 1 × SSRF · PortSwigger Web Security Academy</sub>
       <br><br>
       Every write-up has the same shape: objective, reconnaissance, exploitation, impact and remediation. The fix is part of the finding.
     </td>
@@ -95,7 +95,7 @@
 
 - **I solve problems.** As an engineer I see myself first as a problem solver: when there is a problem, I analyse it meticulously and work on it patiently until it is solved.
 - **I think it through.** I study whatever I take on thoroughly before I start, and a broad background lets me look at it from more than one side: how it is built, how it is run, and how it can be broken.
-- **I write things down.** 42 lab write-ups and 3 field notes so far, each one down to the fix.
+- **I write things down.** 50 lab write-ups and 3 field notes so far, each one down to the fix.
 - **I finish.** Tagged releases, a Windows installer, CI, and a test suite that runs offline.
 - **I build with an AI co-author, and say so.** I set the research questions, the threat model and the rules for what counts as a result. Knowing where a model cannot be trusted is, conveniently, also the job.
 
